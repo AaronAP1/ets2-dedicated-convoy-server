@@ -1,6 +1,6 @@
 SiiNunit
 {
-server_packages_info : _nameless.226.97d8.6908 {
+server_packages_info : _nameless.1f3.bb2d.dd88 {
  version: 1
  dlc_essential_list: 0
  dlc_non_essential_list: 12
@@ -17,24 +17,24 @@ server_packages_info : _nameless.226.97d8.6908 {
  dlc_non_essential_list[10]: 2152080662829
  dlc_non_essential_list[11]: 58739619063725
  mod_list: 10
- mod_list[0]: _nameless.226.9564.6988
- mod_list[1]: _nameless.226.9564.6488
- mod_list[2]: _nameless.226.9564.7688
- mod_list[3]: _nameless.226.9564.6688
- mod_list[4]: _nameless.226.9564.6e08
- mod_list[5]: _nameless.226.9564.6188
- mod_list[6]: _nameless.226.9564.6a08
- mod_list[7]: _nameless.226.9564.6f08
- mod_list[8]: _nameless.226.9564.7888
- mod_list[9]: _nameless.226.9564.6c08
+ mod_list[0]: _nameless.1f3.b122.8e58
+ mod_list[1]: _nameless.1f3.b122.9bd8
+ mod_list[2]: _nameless.1f3.b122.8ed8
+ mod_list[3]: _nameless.1f3.b122.a9d8
+ mod_list[4]: _nameless.1f3.b122.9ed8
+ mod_list[5]: _nameless.1f3.b122.8fd8
+ mod_list[6]: _nameless.1f3.b122.9c58
+ mod_list[7]: _nameless.1f3.b122.96d8
+ mod_list[8]: _nameless.1f3.b122.a6d8
+ mod_list[9]: _nameless.1f3.b122.9058
  map_name: "/map/peru.mbd"
  map_dimensions: (-859136000, -7168000, 1056768000, 13312000)
  roads_data_file_name: "/home/server_packages.dat"
- time_stamp: 1797556726
+ time_stamp: 1797563608
  time_compression: 8.495001
 }
 
-server_mod_detail : _nameless.226.9564.6988 {
+server_mod_detail : _nameless.1f3.b122.8e58 {
  package_name: peruroads
  mod_name: "Peru Roads Fix Andes MP"
  checksum: 16111303870790102124
@@ -44,7 +44,7 @@ server_mod_detail : _nameless.226.9564.6988 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.6488 {
+server_mod_detail : _nameless.1f3.b122.9bd8 {
  package_name: Andes_MPM_1
  mod_name: Andes_MPM_1
  checksum: 10506413154151820380
@@ -54,7 +54,7 @@ server_mod_detail : _nameless.226.9564.6488 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.7688 {
+server_mod_detail : _nameless.1f3.b122.8ed8 {
  package_name: Andes_MPM_2
  mod_name: Andes_MPM_2
  checksum: 12258920038396990525
@@ -64,7 +64,7 @@ server_mod_detail : _nameless.226.9564.7688 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.6688 {
+server_mod_detail : _nameless.1f3.b122.a9d8 {
  package_name: Andes_Conexiones_v4
  mod_name: "Andes_conexiones (v7)"
  checksum: 8396770598286708946
@@ -74,7 +74,7 @@ server_mod_detail : _nameless.226.9564.6688 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.6e08 {
+server_mod_detail : _nameless.1f3.b122.9ed8 {
  package_name: Andes_MPB_1
  mod_name: Andes_MPB_1
  checksum: 4617784398390553279
@@ -84,7 +84,7 @@ server_mod_detail : _nameless.226.9564.6e08 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.6188 {
+server_mod_detail : _nameless.1f3.b122.8fd8 {
  package_name: Andes_MPB_2
  mod_name: Andes_MPB_2
  checksum: 14933075612097888338
@@ -94,7 +94,7 @@ server_mod_detail : _nameless.226.9564.6188 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.6a08 {
+server_mod_detail : _nameless.1f3.b122.9c58 {
  package_name: Andes_MPC
  mod_name: Andes_MPC
  checksum: 405937405696552438
@@ -104,7 +104,7 @@ server_mod_detail : _nameless.226.9564.6a08 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.6f08 {
+server_mod_detail : _nameless.1f3.b122.96d8 {
  package_name: Andes_MPF
  mod_name: Andes_MPF
  checksum: 11352688003351692545
@@ -114,7 +114,7 @@ server_mod_detail : _nameless.226.9564.6f08 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.7888 {
+server_mod_detail : _nameless.1f3.b122.a6d8 {
  package_name: Andes_MPT
  mod_name: Andes_MPT
  checksum: 16405137610023433803
@@ -124,7 +124,7 @@ server_mod_detail : _nameless.226.9564.7888 {
  full_name: true
 }
 
-server_mod_detail : _nameless.226.9564.6c08 {
+server_mod_detail : _nameless.1f3.b122.9058 {
  package_name: andes_mp_4
  mod_name: andes_mp_4
  checksum: 7459971297251800974
