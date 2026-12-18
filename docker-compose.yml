@@ -34,6 +34,8 @@ services:
       - "ETS_SERVER_MAX_PLAYERS=128"
       - "ETS_SERVER_PORT=27015"
       - "ETS_SERVER_QUERY_PORT=27016"
+      # Spawn de IA por jugador (server_config.sii se regenera desde estas variables).
+      - "ETS_SERVER_MAX_AI_VEHICLES_PLAYER_SPAWN=20"
       # Fuerza reescritura de server_config.sii en cada arranque (toma el token de abajo).
       - "ETS_SERVER_WRITE_CONFIG=true"
       # Token GSLT: da el ID persistente. Se define en .env (no commiteado).
